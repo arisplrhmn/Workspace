@@ -1,0 +1,25 @@
+{
+"name": "Workspace",
+"short_name": "Workspace",
+"description": "Catatan pulsa, kendaraan, token listrik, tagihan, hutang, hitung mundur, note, dan salinan teks.",
+"start_url": "./",
+"scope": "./",
+"display": "standalone",
+"background_color": "#050a14",
+"theme_color": "#050a14",
+"orientation": "portrait-primary",
+"icons": [
+{
+"src": "https://placehold.co/192x192/2563eb/ffffff?text=WS",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any maskable"
+},
+{
+"src": "https://placehold.co/512x512/2563eb/ffffff?text=WS",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any maskable"
+}
+]
+}
